@@ -125,6 +125,8 @@ ul, ol { padding: 0; list-style: none; }
 
 .btn-row { display: flex; flex-wrap: wrap; gap: 12px; }
 .note { font-family: var(--mono); font-size: 12px; letter-spacing: .06em; margin-top: 14px; }
+.holiday-sale { margin: 14px 0 28px; max-width: 48em; font-size: 15px; line-height: 1.5; }
+.holiday-sale a { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Header ---------- */
 .site-header {
